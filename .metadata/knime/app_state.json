@@ -1,0 +1,39 @@
+{
+  "version" : "5.7.0.v202509011500",
+  "projects" : [ {
+    "name" : "1_data_prep",
+    "active" : true,
+    "origin" : {
+      "providerId" : "local",
+      "spaceId" : "local",
+      "relativePath" : "1_data_prep"
+    }
+  }, {
+    "name" : "2_data_embedding",
+    "active" : false,
+    "origin" : {
+      "providerId" : "local",
+      "spaceId" : "local",
+      "relativePath" : "2_data_embedding"
+    }
+  } ],
+  "mostRecentlyUsedProjects" : [ {
+    "name" : "1_data_prep",
+    "timeUsed" : "2025-09-24T19:32:01.3957248+07:00",
+    "origin" : {
+      "providerId" : "local",
+      "spaceId" : "local",
+      "projectType" : "WORKFLOW",
+      "relativePath" : "1_data_prep"
+    }
+  }, {
+    "name" : "2_data_embedding",
+    "timeUsed" : "2025-09-24T20:14:42.2851902+07:00",
+    "origin" : {
+      "providerId" : "local",
+      "spaceId" : "local",
+      "projectType" : "WORKFLOW",
+      "relativePath" : "2_data_embedding"
+    }
+  } ]
+}

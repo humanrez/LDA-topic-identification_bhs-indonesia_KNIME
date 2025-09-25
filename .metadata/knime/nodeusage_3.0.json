@@ -1,0 +1,174 @@
+{
+    "version": "5.7.0.v202509011500",
+    "created": "2025-09-24 11:44",
+    "nodestats": {
+        "nodes": [
+            {
+                "id": "org.knime.ext.poi3.node.io.filehandling.excel.reader.ExcelTableReaderNodeFactory",
+                "nodename": "Excel Reader",
+                "nrexecs": 7,
+                "nrfails": 0,
+                "exectime": 5131,
+                "nrcreated": 3,
+                "nrsettingsChanged": 6,
+                "successor": "org.knime.base.node.preproc.stringcleaner.StringCleanerNodeFactory",
+                "successornodename": "String Cleaner"
+            },
+            {
+                "id": "org.knime.base.node.preproc.stringcleaner.StringCleanerNodeFactory",
+                "nodename": "String Cleaner",
+                "nrexecs": 9,
+                "nrfails": 0,
+                "exectime": 1297,
+                "nrcreated": 2,
+                "nrsettingsChanged": 5,
+                "successor": "org.knime.ext.poi3.node.io.filehandling.excel.writer.ExcelTableWriterNodeFactory",
+                "successornodename": "Excel Writer"
+            },
+            {
+                "id": "org.knime.ext.poi3.node.io.filehandling.excel.writer.ExcelTableWriterNodeFactory",
+                "nodename": "Excel Writer",
+                "nrexecs": 7,
+                "nrfails": 4,
+                "exectime": 3180,
+                "nrcreated": 1,
+                "nrsettingsChanged": 6,
+                "successor": "n/a",
+                "successornodename": "n/a"
+            },
+            {
+                "id": "org.knime.ext.textprocessing.nodes.transformation.stringstodocument.StringsToDocumentNodeFactory2",
+                "nodename": "Strings to Document",
+                "nrexecs": 5,
+                "nrfails": 0,
+                "exectime": 3613,
+                "nrcreated": 2,
+                "nrsettingsChanged": 8,
+                "successor": "org.knime.ext.poi3.node.io.filehandling.excel.writer.ExcelTableWriterNodeFactory",
+                "successornodename": "Excel Writer"
+            },
+            {
+                "id": "org.knime.ext.textprocessing.nodes.preprocessing.stopwordfilter.StopWordFilterNodeFactory3",
+                "nodename": "Stop Word Filter",
+                "nrexecs": 2,
+                "nrfails": 0,
+                "exectime": 1035,
+                "nrcreated": 1,
+                "nrsettingsChanged": 2,
+                "successor": "org.knime.ext.textprocessing.nodes.preprocessing.dictreplacer.twoinports.DictionaryReplacer2InPortsNodeFactory2",
+                "successornodename": "Dictionary Replacer"
+            },
+            {
+                "id": "org.knime.base.node.io.tablecreator.TableCreator2NodeFactory",
+                "nodename": "Table Creator",
+                "nrexecs": 1,
+                "nrfails": 0,
+                "exectime": 9,
+                "nrcreated": 1,
+                "nrsettingsChanged": 1,
+                "successor": "org.knime.ext.textprocessing.nodes.preprocessing.stopwordfilter.StopWordFilterNodeFactory3",
+                "successornodename": "Stop Word Filter"
+            },
+            {
+                "id": "org.knime.ext.textprocessing.nodes.preprocessing.porterstemmer.PorterStemmerNodeFactory2",
+                "nodename": "Porter Stemmer",
+                "nrexecs": 0,
+                "nrfails": 0,
+                "exectime": 0,
+                "nrcreated": 1,
+                "nrsettingsChanged": 3,
+                "successor": "n/a",
+                "successornodename": "n/a"
+            },
+            {
+                "id": "org.knime.ext.textprocessing.nodes.preprocessing.kuhlenstemmer.KuhlenStemmerNodeFactory2",
+                "nodename": "Kuhlen Stemmer",
+                "nrexecs": 1,
+                "nrfails": 0,
+                "exectime": 658,
+                "nrcreated": 1,
+                "nrsettingsChanged": 3,
+                "successor": "n/a",
+                "successornodename": "n/a"
+            },
+            {
+                "id": "org.knime.ext.textprocessing.nodes.preprocessing.dictreplacer.twoinports.DictionaryReplacer2InPortsNodeFactory2",
+                "nodename": "Dictionary Replacer",
+                "nrexecs": 0,
+                "nrfails": 0,
+                "exectime": 0,
+                "nrcreated": 2,
+                "nrsettingsChanged": 0,
+                "successor": "n/a",
+                "successornodename": "n/a"
+            },
+            {
+                "id": "org.knime.ext.textprocessing.nodes.preprocessing.dictreplacer.DictionaryReplacerNodeFactory2",
+                "nodename": "Dictionary Replacer (File-based)",
+                "nrexecs": 2,
+                "nrfails": 0,
+                "exectime": 776,
+                "nrcreated": 1,
+                "nrsettingsChanged": 4,
+                "successor": "n/a",
+                "successornodename": "n/a"
+            },
+            {
+                "id": "org.knime.python3.scripting.nodes2.script.PythonScriptNodeFactory",
+                "nodename": "Python Script",
+                "nrexecs": 0,
+                "nrfails": 13,
+                "exectime": 16664,
+                "nrcreated": 1,
+                "nrsettingsChanged": 4,
+                "successor": "n/a",
+                "successornodename": "n/a"
+            },
+            {
+                "id": "org.knime.python2.nodes.script2.Python2ScriptNodeFactory2",
+                "nodename": "Python Script (legacy)",
+                "nrexecs": 1,
+                "nrfails": 2,
+                "exectime": 922588,
+                "nrcreated": 1,
+                "nrsettingsChanged": 6,
+                "successor": "org.knime.ext.textprocessing.nodes.transformation.stringstodocument.StringsToDocumentNodeFactory2",
+                "successornodename": "Strings to Document"
+            },
+            {
+                "id": "org.knime.ext.textprocessing.nodes.transformation.bow.BagOfWordsNodeFactory2",
+                "nodename": "Bag Of Words Creator",
+                "nrexecs": 2,
+                "nrfails": 0,
+                "exectime": 3975,
+                "nrcreated": 2,
+                "nrsettingsChanged": 1,
+                "successor": "n/a",
+                "successornodename": "n/a"
+            }
+        ],
+        "metaNodes": {
+        },
+        "wrappedNodes": {
+        },
+        "createdVia": {
+            "WEB_UI": 19
+        }
+    },
+    "uptime": 6035107,
+    "workflowsOpened": 5,
+    "remoteWorkflowsOpened": 0,
+    "workflowsCreated": 2,
+    "remoteWorkflowsCreated": 0,
+    "columnarStorageWorkflowsOpened": 0,
+    "workflowsImported": 0,
+    "workflowsExported": 0,
+    "webUIPerspectiveSwitches": 0,
+    "javaUIPerspectiveSwitches": 0,
+    "lastUsedPerspective": "none",
+    "launches": 4,
+    "lastApplicationID": "org.knime.product.KNIME_APPLICATION",
+    "timeSinceLastStart": 7668577,
+    "crashes": 0,
+    "properlyShutDown": true
+}
