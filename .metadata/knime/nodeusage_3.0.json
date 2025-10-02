@@ -6,13 +6,13 @@
             {
                 "id": "org.knime.ext.poi3.node.io.filehandling.excel.reader.ExcelTableReaderNodeFactory",
                 "nodename": "Excel Reader",
-                "nrexecs": 7,
+                "nrexecs": 11,
                 "nrfails": 0,
-                "exectime": 5131,
+                "exectime": 7338,
                 "nrcreated": 3,
-                "nrsettingsChanged": 6,
-                "successor": "org.knime.base.node.preproc.stringcleaner.StringCleanerNodeFactory",
-                "successornodename": "String Cleaner"
+                "nrsettingsChanged": 11,
+                "successor": "org.knime.ext.textprocessing.nodes.transformation.stringstodocument.StringsToDocumentNodeFactory2",
+                "successornodename": "Strings to Document"
             },
             {
                 "id": "org.knime.base.node.preproc.stringcleaner.StringCleanerNodeFactory",
@@ -39,11 +39,11 @@
             {
                 "id": "org.knime.ext.textprocessing.nodes.transformation.stringstodocument.StringsToDocumentNodeFactory2",
                 "nodename": "Strings to Document",
-                "nrexecs": 5,
+                "nrexecs": 6,
                 "nrfails": 0,
-                "exectime": 3613,
-                "nrcreated": 2,
-                "nrsettingsChanged": 8,
+                "exectime": 4344,
+                "nrcreated": 3,
+                "nrsettingsChanged": 9,
                 "successor": "org.knime.ext.poi3.node.io.filehandling.excel.writer.ExcelTableWriterNodeFactory",
                 "successornodename": "Excel Writer"
             },
@@ -138,11 +138,110 @@
             {
                 "id": "org.knime.ext.textprocessing.nodes.transformation.bow.BagOfWordsNodeFactory2",
                 "nodename": "Bag Of Words Creator",
+                "nrexecs": 3,
+                "nrfails": 0,
+                "exectime": 4506,
+                "nrcreated": 3,
+                "nrsettingsChanged": 1,
+                "successor": "org.knime.ext.textprocessing.nodes.mining.topic.ParallelTopicExtractorNodeFactory",
+                "successornodename": "Topic Extractor (Parallel LDA)"
+            },
+            {
+                "id": "org.knime.ext.textprocessing.nodes.frequencies.tf.TfNodeFactory",
+                "nodename": "TF",
+                "nrexecs": 1,
+                "nrfails": 0,
+                "exectime": 300,
+                "nrcreated": 1,
+                "nrsettingsChanged": 1,
+                "successor": "org.knime.ext.textprocessing.nodes.cooccurrencecounter.CooccurrenceCounterNodeFactory",
+                "successornodename": "Term Co-Occurrence Counter"
+            },
+            {
+                "id": "org.knime.ext.textprocessing.nodes.view.tagcloud.outport.TagCloudNodeFactory",
+                "nodename": "Tag Cloud",
+                "nrexecs": 3,
+                "nrfails": 0,
+                "exectime": 1255,
+                "nrcreated": 3,
+                "nrsettingsChanged": 0,
+                "successor": "n/a",
+                "successornodename": "n/a"
+            },
+            {
+                "id": "org.knime.ext.textprocessing.nodes.frequencies.idf.IdfNodeFactory",
+                "nodename": "IDF",
+                "nrexecs": 1,
+                "nrfails": 0,
+                "exectime": 211,
+                "nrcreated": 1,
+                "nrsettingsChanged": 0,
+                "successor": "org.knime.ext.textprocessing.nodes.cooccurrencecounter.CooccurrenceCounterNodeFactory",
+                "successornodename": "Term Co-Occurrence Counter"
+            },
+            {
+                "id": "org.knime.ext.textprocessing.nodes.cooccurrencecounter.CooccurrenceCounterNodeFactory",
+                "nodename": "Term Co-Occurrence Counter",
                 "nrexecs": 2,
                 "nrfails": 0,
-                "exectime": 3975,
+                "exectime": 11809,
                 "nrcreated": 2,
+                "nrsettingsChanged": 0,
+                "successor": "n/a",
+                "successornodename": "n/a"
+            },
+            {
+                "id": "org.knime.ext.textprocessing.nodes.mining.topic.ParallelTopicExtractorNodeFactory",
+                "nodename": "Topic Extractor (Parallel LDA)",
+                "nrexecs": 2,
+                "nrfails": 0,
+                "exectime": 148222,
+                "nrcreated": 1,
                 "nrsettingsChanged": 1,
+                "successor": "org.knime.base.views.node.tableview.TableViewNodeFactory",
+                "successornodename": "Table View"
+            },
+            {
+                "id": "org.knime.base.views.node.tableview.TableViewNodeFactory",
+                "nodename": "Table View",
+                "nrexecs": 2,
+                "nrfails": 0,
+                "exectime": 3,
+                "nrcreated": 3,
+                "nrsettingsChanged": 2,
+                "successor": "n/a",
+                "successornodename": "n/a"
+            },
+            {
+                "id": "org.knime.base.views.node.barchart.BarChartNodeFactory",
+                "nodename": "Bar Chart",
+                "nrexecs": 11,
+                "nrfails": 0,
+                "exectime": 85294,
+                "nrcreated": 3,
+                "nrsettingsChanged": 11,
+                "successor": "n/a",
+                "successornodename": "n/a"
+            },
+            {
+                "id": "org.knime.js.base.node.viz.tagcloud.TagCloudViewNodeFactory",
+                "nodename": "Tag Cloud (JavaScript) (legacy)",
+                "nrexecs": 2,
+                "nrfails": 0,
+                "exectime": 14,
+                "nrcreated": 1,
+                "nrsettingsChanged": 3,
+                "successor": "n/a",
+                "successornodename": "n/a"
+            },
+            {
+                "id": "org.knime.base.views.node.lineplot.LinePlotNodeFactory",
+                "nodename": "Line Plot",
+                "nrexecs": 0,
+                "nrfails": 0,
+                "exectime": 0,
+                "nrcreated": 1,
+                "nrsettingsChanged": 0,
                 "successor": "n/a",
                 "successornodename": "n/a"
             }
@@ -152,11 +251,11 @@
         "wrappedNodes": {
         },
         "createdVia": {
-            "WEB_UI": 19
+            "WEB_UI": 37
         }
     },
-    "uptime": 6035107,
-    "workflowsOpened": 5,
+    "uptime": 5525063,
+    "workflowsOpened": 7,
     "remoteWorkflowsOpened": 0,
     "workflowsCreated": 2,
     "remoteWorkflowsCreated": 0,
@@ -166,9 +265,9 @@
     "webUIPerspectiveSwitches": 0,
     "javaUIPerspectiveSwitches": 0,
     "lastUsedPerspective": "none",
-    "launches": 4,
+    "launches": 5,
     "lastApplicationID": "org.knime.product.KNIME_APPLICATION",
-    "timeSinceLastStart": 7668577,
+    "timeSinceLastStart": 3484891,
     "crashes": 0,
-    "properlyShutDown": true
+    "properlyShutDown": false
 }
